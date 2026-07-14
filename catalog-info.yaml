@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: azureFlaskApp
+  description: >
+    Flask API deployment practice in an Azure environment.
+  annotations:
+    github.com/project-slug: linuxlsr/azureFlaskApp
+  tags:
+    - python
+    - flask
+    - azure
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:linuxlsr
